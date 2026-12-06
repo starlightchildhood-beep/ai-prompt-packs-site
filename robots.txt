@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://starlightchildhood-beep.github.io/ai-prompt-packs-site/sitemap.xml

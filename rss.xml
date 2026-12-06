@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Honik AI</title>
+    <link>https://ai-prompt-packs-site.vercel.app</link>
+    <description>Practical guides for AI-driven solopreneurs</description>
+    <language>en-us</language>
+    <atom:link href="https://ai-prompt-packs-site.vercel.app/rss.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Tue, 02 Apr 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The AI Startup Boom: 5 Trends Shaping 2026</title>
+      <link>https://ai-prompt-packs-site.vercel.app/ai-news/ai-startup-boom-2026/</link>
+      <guid>https://ai-prompt-packs-site.vercel.app/ai-news/ai-startup-boom-2026/</guid>
+      <description>From AI-native business models to solo-founder unicorns, here are the five biggest trends redefining what it means to start a company in 2026.</description>
+      <pubDate>Sun, 30 Mar 2026 00:00:00 GMT</pubDate>
+      <author>honik@ai.com (Honik AI)</author>
+    </item>
+    <item>
+      <title>How Solo Founders Are Outperforming Teams with AI</title>
+      <link>https://ai-prompt-packs-site.vercel.app/ai-news/solo-founders-ai-advantage/</link>
+      <guid>https://ai-prompt-packs-site.vercel.app/ai-news/solo-founders-ai-advantage/</guid>
+      <description>One-person companies are generating millions in revenue by leveraging AI tools that replace entire departments.</description>
+      <pubDate>Fri, 28 Mar 2026 00:00:00 GMT</pubDate>
+      <author>honik@ai.com (Honik AI)</author>
+    </item>
+    <item>
+      <title>New AI Business Regulations: What Solopreneurs Need to Know</title>
+      <link>https://ai-prompt-packs-site.vercel.app/ai-news/ai-business-regulations/</link>
+      <guid>https://ai-prompt-packs-site.vercel.app/ai-news/ai-business-regulations/</guid>
+      <description>Governments are rolling out new AI regulations that could impact your solo business.</description>
+      <pubDate>Tue, 25 Mar 2026 00:00:00 GMT</pubDate>
+      <author>honik@ai.com (Honik AI)</author>
+    </item>
+    <item>
+      <title>10 AI Tools to Launch Your MVP in a Weekend</title>
+      <link>https://ai-prompt-packs-site.vercel.app/ai-tools/ai-tools-launch-mvp/</link>
+      <guid>https://ai-prompt-packs-site.vercel.app/ai-tools/ai-tools-launch-mvp/</guid>
+      <description>From idea to working product in 48 hours. These AI tools let solo founders build, launch, and validate MVPs faster than ever.</description>
+      <pubDate>Sun, 30 Mar 2026 00:00:00 GMT</pubDate>
+      <author>honik@ai.com (Honik AI)</author>
+    </item>
+    <item>
+      <title>ChatGPT Business Automation: A Complete Guide</title>
+      <link>https://ai-prompt-packs-site.vercel.app/ai-tools/chatgpt-business-automation/</link>
+      <guid>https://ai-prompt-packs-site.vercel.app/ai-tools/chatgpt-business-automation/</guid>
+      <description>A step-by-step guide to automating your solo business workflows with ChatGPT. Save 20+ hours per week.</description>
+      <pubDate>Fri, 28 Mar 2026 00:00:00 GMT</pubDate>
+      <author>honik@ai.com (Honik AI)</author>
+    </item>
+    <item>
+      <title>Building AI-Powered Revenue Funnels from Scratch</title>
+      <link>https://ai-prompt-packs-site.vercel.app/ai-tools/ai-revenue-funnels/</link>
+      <guid>https://ai-prompt-packs-site.vercel.app/ai-tools/ai-revenue-funnels/</guid>
+      <description>Learn how to create automated sales funnels that use AI to attract, nurture, and convert leads.</description>
+      <pubDate>Tue, 25 Mar 2026 00:00:00 GMT</pubDate>
+      <author>honik@ai.com (Honik AI)</author>
+    </item>
+  </channel>
+</rss>
