@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日全量汇总报告 — 2026-12-06</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0d1117; color: #e6edf3; min-height: 100vh; padding: 2rem; }
+    .container { max-width: 900px; margin: 0 auto; }
+    h1 { font-size: 1.5rem; color: #58a6ff; margin-bottom: 0.5rem; }
+    .meta { color: #8b949e; font-size: 0.85rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; color: #f0883e; margin: 1.5rem 0 0.75rem; border-bottom: 1px solid #21262d; padding-bottom: 0.25rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 0.5rem; border-bottom: 1px solid #21262d; vertical-align: top; }
+    th { color: #8b949e; font-weight: 500; }
+    .status { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 12px; font-size: 0.75rem; white-space: nowrap; }
+    .status-ok { background: rgba(46, 160, 67, 0.15); color: #3fb950; }
+    .status-warn { background: rgba(210, 153, 34, 0.15); color: #d29922; }
+    .status-error { background: rgba(248, 81, 73, 0.15); color: #f85149; }
+    ul { padding-left: 1.5rem; font-size: 0.9rem; line-height: 1.6; }
+    .footer { margin-top: 3rem; text-align: center; color: #484f58; font-size: 0.75rem; }
+    code { background: #161b22; padding: 0.1rem 0.3rem; border-radius: 4px; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📋 每日全量汇总报告 v2.0</h1>
+    <div class="meta">2026-12-06（15:55 HKT 補跑） | 覆蓋 00:00–15:55 | 模型 MiniMax M2.7</div>
+
+    <h2>1️⃣ 【當日成果】</h2>
+    <table>
+      <tr><th>項目</th><th>狀態</th><th>說明</th></tr>
+      <tr><td>根因定位</td><td><span class="status status-ok">✅ 完成</span></td><td>Gateway 停機 5 日（12-02～12-05 零記錄），今日 14:33 重啟；cron 5 日零執行之單一原因</td></tr>
+      <tr><td>Blog v3.1</td><td><span class="status status-ok">✅ 完成</span></td><td>8 篇 MDX + 8 張 MiniMax 圖（Amazon Ergo / MiniMax M4 / Qwen4-35B / Gemini 4 Live / MolmoWeb 2 / Fish Audio S3 Pro / Browser Use 1.0 / AEO 工具）</td></tr>
+      <tr><td>部署備援</td><td><span class="status status-ok">✅ 完成</span></td><td>Vercel token 零資源授權 → 改用 GitHub Pages，8 篇 + 8 圖全 200 ✅</td></tr>
+      <tr><td>Twitter 排程</td><td><span class="status status-ok">✅ 完成</span></td><td>Buffer 8/8 scheduled（12-07～12-08），全部 ≤280 字符（實測最長 275）</td></tr>
+      <tr><td>GEO/SEO 修復</td><td><span class="status status-ok">✅ 完成</span></td><td>sitemap 12→893 URL、JSON-LD @id、frontmatter image + og:image + canonical、新增 site.ts</td></tr>
+      <tr><td>SNKRDUNK + QC</td><td><span class="status status-ok">✅ 完成</span></td><td>804 產品；首次加 live API 對比驗證；修復 12-01 壞基準（440 假 +414%）→ 重設 10-25</td></tr>
+      <tr><td>HKWeb 研究 Day 7</td><td><span class="status status-ok">✅ 完成</span></td><td>每週總結 + 下週計劃；11 家香港建站公開價 + GEO 全球收費基準 + IoTree 實測</td></tr>
+      <tr><td>深度學習 Job 2 + Job 4</td><td><span class="status status-ok">✅ 完成</span></td><td>AI-Agent 技術 40KB + 推廣營銷 13KB；各產 5 + 4 條系統提案</td></tr>
+    </table>
+
+    <h2>2️⃣ 【項目進度】</h2>
+    <table>
+      <tr><th>項目</th><th>狀態</th><th>說明</th></tr>
+      <tr><td>Twitter @AiForSuccess</td><td><span class="status status-warn">🟡 已復排</span></td><td>Buffer 8 條 scheduled；上一批 sent 停 10-26（靜默 41 日）</td></tr>
+      <tr><td>ai-prompt-packs Blog</td><td><span class="status status-ok">🟢 GitHub Pages</span></td><td>本地 Vercel 仍停 2026-04-02；GH Pages 全 200，893 URL sitemap</td></tr>
+      <tr><td>TCGBOXCHECK</td><td><span class="status status-warn">🟡 資料新站舊</span></td><td>本地 804 產品已 commit faa2030；線上仍舊（無 git remote / .vercel link → 無 Pages 退路）</td></tr>
+      <tr><td>Career AI Kit</td><td><span class="status status-ok">🟢 銷售中</span></td><td>Gumroad 被動銷售</td></tr>
+      <tr><td>HKWeb</td><td><span class="status status-ok">🟢 研究完成</span></td><td>HK$3,800 ≈ 全球 GEO 中位 7%，定價站得住；待 Ed 授權網站</td></tr>
+      <tr><td>SearXNG</td><td><span class="status status-error">🔴 離線</span></td><td>localhost:8888 000，全程 fallback mmx search</td></tr>
+    </table>
+
+    <h2>3️⃣ 【成本消耗】</h2>
+    <table>
+      <tr><th>項目</th><th>今日</th><th>說明</th></tr>
+      <tr><td>MiniMax API（Text）</td><td>≈ US$2.0–2.5</td><td>cron 實測 input 1.52M / output 98k；連 Job 2/4 + HKWeb + 本報告估算 input ≈2.5M / output ≈200k / cache ≈30M</td></tr>
+      <tr><td>MiniMax image-01</td><td>&lt; US$0.5</td><td>8 張（Job 3）</td></tr>
+      <tr><td>Vercel / Buffer / GitHub Pages / Jina</td><td>US$0</td><td>免費層</td></tr>
+      <tr><td>月度預算剩餘</td><td><span class="status status-warn">⚠️ 未設上限</span></td><td>第 3 次提案：US$50/月硬上限 + 每 job token 成本欄位</td></tr>
+    </table>
+
+    <h2>4️⃣ 【異常處理】</h2>
+    <table>
+      <tr><th>異常</th><th>處理</th></tr>
+      <tr><td>Gateway 停機 5 日</td><td>✅ 14:33 重啟；補跑需 staggered catch-up（避免撞 MiniMax 併發上限）</td></tr>
+      <tr><td>Vercel token invalid</td><td>✅ 改 GitHub Pages；🔴 tcgboxcheck 仍無退路</td></tr>
+      <tr><td>Discord / Telegram 401</td><td>🔴 第 6 日未解 → 所有 cron announce 投遞斷</td></tr>
+      <tr><td>SNKRDUNK 12-01 壞基準</td><td>✅ 基準重設 2026-10-25 + 加 baseline_note；&gt;10% 波動 181 個</td></tr>
+      <tr><td>掃描腳本無自我驗證</td><td>✅ 新增 live API 抽比 QC（壞數據曾靜靜上線 5 日）</td></tr>
+      <tr><td>10/11 cron error，3 個無原因</td><td>🔴 需補錯誤捕撈落盤（lastError=None = 無告警基礎）</td></tr>
+      <tr><td>OpenClaw 2026.3.13 落後 2026.12.3</td><td>🟡 待 token 修好 + cron 綠燈後升級</td></tr>
+    </table>
+
+    <h2>5️⃣ 【待確認匯總】</h2>
+    <ul>
+      <li>🔴 新 Discord bot token（openclaw.json channels.discord.token）→ 恢復全部 cron 投遞</li>
+      <li>🔴 新 Telegram bot token（@BotFather /revoke）</li>
+      <li>🔴 <code>npx vercel login</code>（瀏覽器授權；token limited、零資源授權）→ 解鎖 tcgboxcheck</li>
+      <li>🟡 主網域決策：vercel.app vs GitHub Pages（目前 tweet 指向 GH Pages）</li>
+      <li>🟡 若轉 vercel.app → 需重排 8 條 tweet 連結</li>
+      <li>🟡 GitHub PAT 明文在 git remote URL → 建議 git remote set-url 移除</li>
+      <li>🟡 檢查 MacBook 睡眠／自動關機設定</li>
+      <li>🟡 HKWeb 官網／方案頁執行權限 + 與 hkweb.com.hk 同名混淆風險</li>
+    </ul>
+
+    <h2>6️⃣ 【學習成果】（Job 2 + Job 4）</h2>
+    <table>
+      <tr><th>來源</th><th>核心發現</th></tr>
+      <tr><td>Job 2 · AI-Agent</td><td>MCP 兩歲：Skills over MCP beta + Tasks/Elicitation GA，server 由工具端點變窄職能同儕 agent；<strong>只有 MCP Apps 是 Stable，其餘全 Beta</strong></td></tr>
+      <tr><td>Job 2</td><td>MCP Events 已 Beta（SEP-3415），<strong>OpenClaw 自己在 client matrix</strong>（webhook only）；Postman 已 full 支援 + cursor 續傳</td></tr>
+      <tr><td>Job 2</td><td>MCP reference servers v2.5.0 修 8 漏洞 →「唯讀工具」也能 lazy fetch 執行任意程式</td></tr>
+      <tr><td>Job 2</td><td>AIRQ Q2：<strong>僅 11% 生產 agent 通過安全評測</strong>，98% 同時具備讀私資+不可信內容+對外動作</td></tr>
+      <tr><td>Job 2</td><td>2026 年 11–12 月模型換底高峰：404 斷線 / 靜默改路由（最陰險）/ 價格翻倍 → 變更需被觀測</td></tr>
+      <tr><td>Job 4 · 推廣營銷</td><td><strong>Google 2025-10-17 廢除 Privacy Sandbox</strong>；第三方 cookie 預設封鎖 1/5–40% 流量 → first/zero-party 是唯一持久燃料</td></tr>
+      <tr><td>Job 4</td><td>KPI 必須是結果不是活動：ROI 評分僅 4.36/7，60% CMO 已被要求回報營收影響 → Ed 方向對，但鏈路斷在 Gumroad 營收端</td></tr>
+      <tr><td>Job 4</td><td>一人公司護城河是成本結構不是 AI 本身（中國 731.5 萬戶、+42.3%）</td></tr>
+      <tr><td>Job 4</td><td>81% 已在用 agent 但僅 21% 有 agentic governance → 合規缺口即市場缺口</td></tr>
+    </table>
+
+    <h2>7️⃣ 【系統提案】（今日新增 9 條）</h2>
+    <ul>
+      <li><strong>Job 2（5）</strong>：① MCP Events cursor 語意本地事件匯流排（pending.jsonl + checkpoint + truncated）② Skill 安裝安全 SOP（skill-vetter + ClawScan + REGISTRY）③ 模型指紋監測（probe prompt 偵測靜默改路由）④ 安全稽核閘門實測表（security-baseline.md）⑤ 恢復可觀測性（401 直接告警 / 5xx 退避 / 無原因 = 最高嚴重度）</li>
+      <li><strong>Job 4（4）</strong>：⑥ 零方數據偏好中心 ⑦ Attribution Spine（來源→轉換→收入最短鏈路）⑧ Agent 決策日誌 ⑨ Task/Credit 預算護欄（三級降級）</li>
+    </ul>
+
+    <h2>8️⃣ 【次日計劃】（2026-12-07）</h2>
+    <ul>
+      <li>🔴 追 Ed 三項憑證（Discord / Telegram / Vercel）→ 一到即恢復投遞 + 部署 tcgboxcheck</li>
+      <li>🟢 補 cron job 錯誤捕撈落盤（3 個 lastError=None）</li>
+      <li>🟢 SNKRDUNK 晚間掃描（21:00）→ 對比 12-06 基準驗證 181 個波動真實性</li>
+      <li>🟢 Blog 12-07 批次（0:00 / 12:00），延用「先部署 → 再排 Buffer + editPost」順序</li>
+      <li>🟢 建立 memory/agent-log/ + memory/events/pending.jsonl 骨架試點</li>
+      <li>🟡 HKWeb 官網／方案頁落地（待 Ed 授權）</li>
+      <li>🔴 檢查 MacBook 電源／睡眠設定</li>
+    </ul>
+
+<div class="footer">
+      報告生成：A Athena 🌾 | 2026-12-06 15:55 HKT | 每日全量汇总报告 v2.0
+    </div>
+  </div>
+</body>
+</html>
