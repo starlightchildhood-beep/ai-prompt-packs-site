@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>每日全量汇总报告 — 2026-12-06</title>
+  <title>每日全量汇总报告 — 2026-12-17</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0d1117; color: #e6edf3; min-height: 100vh; padding: 2rem; }
@@ -26,98 +26,90 @@
 <body>
   <div class="container">
     <h1>📋 每日全量汇总报告 v2.0</h1>
-    <div class="meta">2026-12-06（15:55 HKT 補跑） | 覆蓋 00:00–15:55 | 模型 MiniMax M2.7</div>
+    <div class="meta">2026-12-17 19:05 HKT | 覆蓋 00:00–19:05 | 模型 MiniMax M2.7</div>
 
     <h2>1️⃣ 【當日成果】</h2>
     <table>
       <tr><th>項目</th><th>狀態</th><th>說明</th></tr>
-      <tr><td>根因定位</td><td><span class="status status-ok">✅ 完成</span></td><td>Gateway 停機 5 日（12-02～12-05 零記錄），今日 14:33 重啟；cron 5 日零執行之單一原因</td></tr>
-      <tr><td>Blog v3.1</td><td><span class="status status-ok">✅ 完成</span></td><td>8 篇 MDX + 8 張 MiniMax 圖（Amazon Ergo / MiniMax M4 / Qwen4-35B / Gemini 4 Live / MolmoWeb 2 / Fish Audio S3 Pro / Browser Use 1.0 / AEO 工具）</td></tr>
-      <tr><td>部署備援</td><td><span class="status status-ok">✅ 完成</span></td><td>Vercel token 零資源授權 → 改用 GitHub Pages，8 篇 + 8 圖全 200 ✅</td></tr>
-      <tr><td>Twitter 排程</td><td><span class="status status-ok">✅ 完成</span></td><td>Buffer 8/8 scheduled（12-07～12-08），全部 ≤280 字符（實測最長 275）</td></tr>
-      <tr><td>GEO/SEO 修復</td><td><span class="status status-ok">✅ 完成</span></td><td>sitemap 12→893 URL、JSON-LD @id、frontmatter image + og:image + canonical、新增 site.ts</td></tr>
-      <tr><td>SNKRDUNK + QC</td><td><span class="status status-ok">✅ 完成</span></td><td>804 產品；首次加 live API 對比驗證；修復 12-01 壞基準（440 假 +414%）→ 重設 10-25</td></tr>
-      <tr><td>HKWeb 研究 Day 7</td><td><span class="status status-ok">✅ 完成</span></td><td>每週總結 + 下週計劃；11 家香港建站公開價 + GEO 全球收費基準 + IoTree 實測</td></tr>
-      <tr><td>深度學習 Job 2 + Job 4</td><td><span class="status status-ok">✅ 完成</span></td><td>AI-Agent 技術 40KB + 推廣營銷 13KB；各產 5 + 4 條系統提案</td></tr>
+      <tr><td>Gateway 復機</td><td><span class="status status-ok">✅ 完成</span></td><td>18:52 重啟（第 2 次停機後）並補跑 missed jobs</td></tr>
+      <tr><td>HKWeb 研究 Day 4</td><td><span class="status status-ok">✅ 完成</span></td><td>推廣渠道分析：LinkedIn 個人檔案=AI 引用第二大來源 / Google Business Profile 藍海 / 全渠道成本差 HK$800-1,200 vs HK$320-560</td></tr>
+      <tr><td>SNKRDUNK 晚間掃描</td><td><span class="status status-ok">✅ 完成</span></td><td>39 頁 / 1170 產品 → 產品庫 805；基準比率 0.991；&gt;10% 波動 63 個；commit 5c9a1ef + Pages 部署成功</td></tr>
+      <tr><td>Job 4 推廣營銷學習</td><td><span class="status status-ok">✅ 完成</span></td><td>18:52–18:56，6 大發現 + 4 條系統提案</td></tr>
+      <tr><td>記憶同步</td><td><span class="status status-ok">✅ 完成</span></td><td>wings/ed/decisions.md + preferences.md；CURRENT_PROJECT.md 由 10-21 過期版更新至 12-17</td></tr>
+      <tr><td>Blog + Twitter 產出</td><td><span class="status status-error">❌ 無</span></td><td>content/ 最新 MDX 仍停 12-06；18:52 啟動的 Job 至今無新檔</td></tr>
     </table>
 
     <h2>2️⃣ 【項目進度】</h2>
     <table>
       <tr><th>項目</th><th>狀態</th><th>說明</th></tr>
-      <tr><td>Twitter @AiForSuccess</td><td><span class="status status-warn">🟡 已復排</span></td><td>Buffer 8 條 scheduled；上一批 sent 停 10-26（靜默 41 日）</td></tr>
-      <tr><td>ai-prompt-packs Blog</td><td><span class="status status-ok">🟢 GitHub Pages</span></td><td>本地 Vercel 仍停 2026-04-02；GH Pages 全 200，893 URL sitemap</td></tr>
-      <tr><td>TCGBOXCHECK</td><td><span class="status status-warn">🟡 資料新站舊</span></td><td>本地 804 產品已 commit faa2030；線上仍舊（無 git remote / .vercel link → 無 Pages 退路）</td></tr>
       <tr><td>Career AI Kit</td><td><span class="status status-ok">🟢 銷售中</span></td><td>Gumroad 被動銷售</td></tr>
-      <tr><td>HKWeb</td><td><span class="status status-ok">🟢 研究完成</span></td><td>HK$3,800 ≈ 全球 GEO 中位 7%，定價站得住；待 Ed 授權網站</td></tr>
-      <tr><td>SearXNG</td><td><span class="status status-error">🔴 離線</span></td><td>localhost:8888 000，全程 fallback mmx search</td></tr>
+      <tr><td>TCGBOXCHECK</td><td><span class="status status-warn">🟡 變現實驗中</span></td><td>805 產品，掃描正常，線上 200</td></tr>
+      <tr><td>Blog (GH Pages)</td><td><span class="status status-warn">🟡 停更</span></td><td>站點 200，內容停更 11 日</td></tr>
+      <tr><td>Twitter @AiForSuccess</td><td><span class="status status-warn">🟡 靜默</span></td><td>Buffer 通道已連；最後已發 12-08T03:30Z，scheduled=0 → 靜默 9 日</td></tr>
+      <tr><td>HKWeb</td><td><span class="status status-ok">🟢 研究正常</span></td><td>Day 4 推廣渠道分析</td></tr>
     </table>
 
     <h2>3️⃣ 【成本消耗】</h2>
     <table>
       <tr><th>項目</th><th>今日</th><th>說明</th></tr>
-      <tr><td>MiniMax API（Text）</td><td>≈ US$2.0–2.5</td><td>cron 實測 input 1.52M / output 98k；連 Job 2/4 + HKWeb + 本報告估算 input ≈2.5M / output ≈200k / cache ≈30M</td></tr>
-      <tr><td>MiniMax image-01</td><td>&lt; US$0.5</td><td>8 張（Job 3）</td></tr>
-      <tr><td>Vercel / Buffer / GitHub Pages / Jina</td><td>US$0</td><td>免費層</td></tr>
-      <tr><td>月度預算剩餘</td><td><span class="status status-warn">⚠️ 未設上限</span></td><td>第 3 次提案：US$50/月硬上限 + 每 job token 成本欄位</td></tr>
+      <tr><td>MiniMax API（Text）</td><td>US$0.27</td><td>5 個 session：input 314k / output 43k；本報告 US$0.09</td></tr>
+      <tr><td>Buffer / GitHub Pages / SearXNG</td><td>US$0</td><td>免費層</td></tr>
+      <tr><td>月度預算剩餘</td><td><span class="status status-warn">⚠️ 未設上限</span></td><td>連續第 4 次提案：baseline = 實測 × 1.5 → US$15/月，硬上限 US$50/月</td></tr>
     </table>
 
     <h2>4️⃣ 【異常處理】</h2>
     <table>
       <tr><th>異常</th><th>處理</th></tr>
-      <tr><td>Gateway 停機 5 日</td><td>✅ 14:33 重啟；補跑需 staggered catch-up（避免撞 MiniMax 併發上限）</td></tr>
-      <tr><td>Vercel token invalid</td><td>✅ 改 GitHub Pages；🔴 tcgboxcheck 仍無退路</td></tr>
-      <tr><td>Discord / Telegram 401</td><td>🔴 第 6 日未解 → 所有 cron announce 投遞斷</td></tr>
-      <tr><td>SNKRDUNK 12-01 壞基準</td><td>✅ 基準重設 2026-10-25 + 加 baseline_note；&gt;10% 波動 181 個</td></tr>
-      <tr><td>掃描腳本無自我驗證</td><td>✅ 新增 live API 抽比 QC（壞數據曾靜靜上線 5 日）</td></tr>
-      <tr><td>10/11 cron error，3 個無原因</td><td>🔴 需補錯誤捕撈落盤（lastError=None = 無告警基礎）</td></tr>
-      <tr><td>OpenClaw 2026.3.13 落後 2026.12.3</td><td>🟡 待 token 修好 + cron 綠燈後升級</td></tr>
+      <tr><td>Gateway 第 2 次停機（12-06～12-17）</td><td>✅ 18:52 重啟 + 補跑；🔴 根因為 MacBook 睡眠/自動關機，待 Ed 處理</td></tr>
+      <tr><td>Discord 403（Cloudflare 1010）/ Telegram 401</td><td>🔴 cron announce 全斷（每日報告連續 26 次 error、深度學習 60 次、SNKRDUNK 各 19 次）</td></tr>
+      <tr><td>Blog / Twitter / SNKRDUNK job error</td><td>🔴 auth / timeout；18:52 啟動的 Job 無任何產出，根因待查</td></tr>
+      <tr><td>deploy-pages.sh 相對路徑</td><td>✅ TCGBOXCHECK 已改絕對路徑，今日成功；🔴 cron payload 內仍寫相對路徑，待修</td></tr>
     </table>
 
     <h2>5️⃣ 【待確認匯總】</h2>
     <ul>
-      <li>🔴 新 Discord bot token（openclaw.json channels.discord.token）→ 恢復全部 cron 投遞</li>
-      <li>🔴 新 Telegram bot token（@BotFather /revoke）</li>
-      <li>🔴 <code>npx vercel login</code>（瀏覽器授權；token limited、零資源授權）→ 解鎖 tcgboxcheck</li>
-      <li>🟡 主網域決策：vercel.app vs GitHub Pages（目前 tweet 指向 GH Pages）</li>
-      <li>🟡 若轉 vercel.app → 需重排 8 條 tweet 連結</li>
-      <li>🟡 GitHub PAT 明文在 git remote URL → 建議 git remote set-url 移除</li>
-      <li>🟡 檢查 MacBook 睡眠／自動關機設定</li>
-      <li>🟡 HKWeb 官網／方案頁執行權限 + 與 hkweb.com.hk 同名混淆風險</li>
+      <li>🔴 MacBook 睡眠／自動關機設定（兩次停機共同根因，最優先）</li>
+      <li>🔴 新 Discord bot token（恢復全部 cron 投遞）</li>
+      <li>🔴 新 Telegram bot token</li>
+      <li>🟡 HKWeb 三大 P0 是否執行：LinkedIn 個人檔案升級 / Google Business Profile 認領 / WhatsApp CTA</li>
+      <li>🟡 Blog CTA 改「email 名單優先」是否批准（短期攔截產品頁流量）</li>
+      <li>🟡 Agent 動作三層分級是否生效（對外發文改為等人審核？）</li>
+      <li>🟡 <code>vercel link</code>（官網／blog 更新唯一阻塞；token 已失效，唔准再試）</li>
     </ul>
 
-    <h2>6️⃣ 【學習成果】（Job 2 + Job 4）</h2>
+    <h2>6️⃣ 【學習成果】（Job 4 今日；Job 2 今日未產出，最近 = 12-06）</h2>
     <table>
       <tr><th>來源</th><th>核心發現</th></tr>
-      <tr><td>Job 2 · AI-Agent</td><td>MCP 兩歲：Skills over MCP beta + Tasks/Elicitation GA，server 由工具端點變窄職能同儕 agent；<strong>只有 MCP Apps 是 Stable，其餘全 Beta</strong></td></tr>
-      <tr><td>Job 2</td><td>MCP Events 已 Beta（SEP-3415），<strong>OpenClaw 自己在 client matrix</strong>（webhook only）；Postman 已 full 支援 + cursor 續傳</td></tr>
-      <tr><td>Job 2</td><td>MCP reference servers v2.5.0 修 8 漏洞 →「唯讀工具」也能 lazy fetch 執行任意程式</td></tr>
-      <tr><td>Job 2</td><td>AIRQ Q2：<strong>僅 11% 生產 agent 通過安全評測</strong>，98% 同時具備讀私資+不可信內容+對外動作</td></tr>
-      <tr><td>Job 2</td><td>2026 年 11–12 月模型換底高峰：404 斷線 / 靜默改路由（最陰險）/ 價格翻倍 → 變更需被觀測</td></tr>
-      <tr><td>Job 4 · 推廣營銷</td><td><strong>Google 2025-10-17 廢除 Privacy Sandbox</strong>；第三方 cookie 預設封鎖 1/5–40% 流量 → first/zero-party 是唯一持久燃料</td></tr>
-      <tr><td>Job 4</td><td>KPI 必須是結果不是活動：ROI 評分僅 4.36/7，60% CMO 已被要求回報營收影響 → Ed 方向對，但鏈路斷在 Gumroad 營收端</td></tr>
-      <tr><td>Job 4</td><td>一人公司護城河是成本結構不是 AI 本身（中國 731.5 萬戶、+42.3%）</td></tr>
-      <tr><td>Job 4</td><td>81% 已在用 agent 但僅 21% 有 agentic governance → 合規缺口即市場缺口</td></tr>
+      <tr><td>Job 4</td><td>一人公司進入官方統計期：1600 萬戶 / +47% / Carta 36.3%；但 52.4% 卡在市場驗證、僅 10.5% 月營收達標 → 產品要往「流程替代」走</td></tr>
+      <tr><td>Job 4</td><td>AI 算力已超越人力成為一人公司第一大固定開支 → Ed 的 cron 支出零護欄</td></tr>
+      <tr><td>Job 4</td><td>SEO 勝負手是「被 AI 引用」而非排名：AI visits 0.7% 但佔註冊 8%，GSC 是盲區</td></tr>
+      <tr><td>Job 4</td><td>可引用寫作結構（答案前置／段落自足／數字帶出處）＝ 同一份工本、兩個回報</td></tr>
+      <tr><td>Job 4</td><td>社群單位變成「單平台內容支柱」；留言區痛點是最被低估的選題來源</td></tr>
+      <tr><td>Job 4</td><td>Agent 落地標準路徑：三層邊界 + 90 天計畫 + 基線對比；Ed 缺口 = 有授權、無分級、無基線</td></tr>
+      <tr><td>Job 4</td><td>一人公司隱性雷區 = 財產獨立舉證、公私帳混同、現金流緩衝不足</td></tr>
     </table>
 
-    <h2>7️⃣ 【系統提案】（今日新增 9 條）</h2>
+    <h2>7️⃣ 【系統提案】（今日新增 4 條）</h2>
     <ul>
-      <li><strong>Job 2（5）</strong>：① MCP Events cursor 語意本地事件匯流排（pending.jsonl + checkpoint + truncated）② Skill 安裝安全 SOP（skill-vetter + ClawScan + REGISTRY）③ 模型指紋監測（probe prompt 偵測靜默改路由）④ 安全稽核閘門實測表（security-baseline.md）⑤ 恢復可觀測性（401 直接告警 / 5xx 退避 / 無原因 = 最高嚴重度）</li>
-      <li><strong>Job 4（4）</strong>：⑥ 零方數據偏好中心 ⑦ Attribution Spine（來源→轉換→收入最短鏈路）⑧ Agent 決策日誌 ⑨ Task/Credit 預算護欄（三級降級）</li>
+      <li><strong>AI 引用追蹤層</strong>：每月抽 10 個主題問 AI 是否引用本站；CMS Platform 加「AI 來源 visits + 轉換」欄位；Blog prompt 加三條可引用性硬規則；補 Bing Webmaster Tools sitemap</li>
+      <li><strong>Agent 動作三層邊界表</strong>：自主 / 等審核 / 只升級，寫入 MEMORY.md 或 TOOLS.md 全域規則段</li>
+      <li><strong>API 算力預算護欄</strong>：每 workflow 記錄模型 × 步驟 × 觸發次數；三級降級；降級順序先「趨勢搜尋類 job」後「營收類 job」</li>
+      <li><strong>部落格漏斗改造</strong>：email 名單優先於產品頁直導（$29 產品 × 名單 2%）</li>
     </ul>
 
-    <h2>8️⃣ 【次日計劃】（2026-12-07）</h2>
+    <h2>8️⃣ 【次日計劃】（2026-12-18）</h2>
     <ul>
-      <li>🔴 追 Ed 三項憑證（Discord / Telegram / Vercel）→ 一到即恢復投遞 + 部署 tcgboxcheck</li>
-      <li>🟢 補 cron job 錯誤捕撈落盤（3 個 lastError=None）</li>
-      <li>🟢 SNKRDUNK 晚間掃描（21:00）→ 對比 12-06 基準驗證 181 個波動真實性</li>
-      <li>🟢 Blog 12-07 批次（0:00 / 12:00），延用「先部署 → 再排 Buffer + editPost」順序</li>
-      <li>🟢 建立 memory/agent-log/ + memory/events/pending.jsonl 骨架試點</li>
-      <li>🟡 HKWeb 官網／方案頁落地（待 Ed 授權）</li>
-      <li>🔴 檢查 MacBook 電源／睡眠設定</li>
+      <li>🔴 追 Ed 三項憑證（MacBook 睡眠 / Discord token / Telegram token）→ 一到即恢復投遞與排程</li>
+      <li>🔴 修 Blog + Twitter job：確認 18:52 無產出的根因（auth 403 vs 內容失敗），恢復 8 篇 + 8 tweet 並排入 Buffer</li>
+      <li>🟢 修 cron payload：deploy-pages.sh 絕對路徑 + SNKRDUNK 早晚 job auth</li>
+      <li>🟢 產出成本 baseline 報告（各 workflow 月成本 + 三級降級順序）→ 寫入 MEMORY.md</li>
+      <li>🟢 Blog 生成 prompt 加三條可引用性規則 + CTA 改 email 名單（待 Ed 批准）</li>
+      <li>🟢 SNKRDUNK 早晚掃描持續，對比 805 基準驗證 63 個波動真實性</li>
+      <li>🟡 HKWeb 官網／blog 更新（待 <code>vercel link</code> 或改 Pages 部署）</li>
     </ul>
 
 <div class="footer">
-      報告生成：A Athena 🌾 | 2026-12-06 15:55 HKT | 每日全量汇总报告 v2.0
+      報告生成：A Athena 🌾 | 2026-12-17 19:05 HKT | 每日全量汇总报告 v2.0
     </div>
   </div>
 </body>
